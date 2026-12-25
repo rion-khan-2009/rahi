@@ -1,9 +1,9 @@
 // ছবি বদলাতে বা ক্রম পাল্টাতে শুধু এই তালিকা বদলান। caption চাইলে লিখুন।
-const PHOTOS = [1,2,3,4,5,6,7,8,9].map(n => ({ src: `photos/${n}.jpg`, caption: "" }));
+const PHOTOS = [1,2,3,4,5,6,7,8,9,10].map(n => ({ src: `photos/${n}.jpg`, caption: "" }));
 // কোন অধ্যায়ে কোন ছবি (ছবির নম্বর)
 const PICK = { birthday: 5, intro: 2, forest: 4, finale: 3 };
 
-const LETTER = `Happy Birthday, Rahi Muni! ❤️
+const LETTER = `Happy Birthday, Rahi Muni! <3
 
 Wishing you a very happy birthday! May your life be filled with happiness, success, peace, and endless beautiful moments. May all your dreams come true, and may you always have reasons to smile.
 
@@ -27,7 +27,7 @@ I don't expect anything from you through these words. I just wanted to express a
 
 As you begin a new chapter of your life with your new partner, I wish you both endless happiness, mutual respect, understanding, and success. May Allah bless your journey and keep you happy.
 
-Happy Birthday once again, Rahi Muni. ❤️
+Happy Birthday once again, Rahi Muni. <3
 
 No matter how much life changes, I will always be grateful that our paths crossed. Take care of yourself, keep smiling, and never stop chasing your dreams.
 

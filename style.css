@@ -20,9 +20,6 @@ h1,h2{font-family:'Playfair Display','Noto Serif Bengali',serif;line-height:1.45
 .letter{background:repeating-linear-gradient(#22151f 0 31px,#3a2533 32px);text-align:left;border-radius:10px;border:1px solid #e8a0b455;padding:22px}
 .env{font-size:5rem;background:none;border:0}
 .date{border:1px solid var(--gold);border-radius:24px;padding:16px 34px;box-shadow:0 0 35px #e9c98b55;color:var(--gold);font:600 1.6rem 'Playfair Display',serif}
-.cake{position:relative;width:170px;height:100px;margin-top:40px;border-radius:14px;background:linear-gradient(var(--ink) 0 18%,var(--rose) 18% 58%,var(--lav) 58%)}
-.cake i{position:absolute;bottom:100%;width:8px;height:30px;background:var(--gold)}
-.cake i:after{content:'';position:absolute;bottom:32px;left:-3px;width:14px;height:20px;border-radius:50% 50% 45% 45%;background:#ffb347;box-shadow:0 0 22px #ffb347;animation:fl .4s infinite alternate}
 @keyframes fl{to{transform:scale(.85,1.12)}}
 #fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:4}
 #fx span{position:absolute;top:-40px;animation:fall linear infinite;opacity:.6}
@@ -33,3 +30,42 @@ h1,h2{font-family:'Playfair Display','Noto Serif Bengali',serif;line-height:1.45
 .overlay{position:fixed;inset:0;z-index:9;background:#100b10f5;display:flex;flex-direction:column;align-items:center;gap:12px;padding:20px;overflow:auto}
 .overlay img{max-width:100%;max-height:70vh;margin:auto;border-radius:14px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#fx{display:none}}
+
+button>*{pointer-events:none}.note{color:var(--gold);font-size:.95rem}
+.photo{padding:7px;background:linear-gradient(135deg,var(--gold),var(--rose),var(--lav),var(--gold));border-radius:48% 48% 18px 18px/22% 22% 18px 18px;box-shadow:0 0 0 1px var(--bg),0 0 0 4px #e9c98b66,0 0 45px #e8a0b466}
+.grid{padding:8px 4px}.grid img{background:#fbf1f3;padding:7px 7px 28px;border-radius:4px;transform:rotate(-2.5deg);box-shadow:0 8px 22px #0009,0 0 16px #e8a0b455;break-inside:avoid;margin-bottom:18px}
+.grid img:nth-child(even){transform:rotate(2.5deg);background:#efe8fa}.grid img:nth-child(3n){border:2px solid var(--gold)}
+#box img{border:8px solid #fbf1f3;border-bottom-width:30px;animation:flip .6s}@keyframes flip{from{transform:rotateY(90deg)}}
+#fx span{width:12px;height:12px;background:var(--c,#e8a0b4)}
+#fx .petal{border-radius:100% 0 100% 0}#fx .leaf{width:18px;height:10px;border-radius:100% 0;background:#7fae88}
+#fx .spark{clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+#fx .confetti{width:7px;height:14px}
+#fx .balloon{width:34px;height:42px;border-radius:50%;box-shadow:inset -6px -6px 10px #0004}
+#fx .balloon:after{content:'';position:absolute;top:100%;left:50%;width:1px;height:36px;background:#fff8}
+#fx .fly{background:none;width:30px;height:24px}
+.fly:before,.fly:after{content:'';position:absolute;top:0;width:15px;height:22px;background:radial-gradient(var(--gold),var(--c) 70%);animation:wing .5s ease-in-out infinite alternate}
+.fly:before{left:0;border-radius:90% 10% 50% 60%;transform-origin:right}.fly:after{right:0;border-radius:10% 90% 60% 50%;transform-origin:left}
+@keyframes wing{to{transform:scaleX(.35)}}
+.env{width:130px;height:88px;border-radius:8px;position:relative;background:var(--rose)}
+.env:before{content:'';position:absolute;inset:0 0 40% 0;background:#f4c3d1;clip-path:polygon(0 0,100% 0,50% 100%)}
+.env:after{content:'';position:absolute;left:53px;top:38px;width:22px;height:22px;border-radius:50%;background:#8d2f52}
+.cap{width:90px;height:46px;background:var(--lav);clip-path:polygon(50% 0,100% 40%,78% 50%,78% 100%,22% 100%,22% 50%,0 40%)}
+.card em{display:block;width:12px;height:12px;margin:0 auto 8px;background:var(--gold);transform:rotate(45deg)}
+.wish{width:100%;min-height:76px;border-radius:18px;border-color:var(--lav)}.wish span,.wish.open b{display:none}.wish.open span{display:block;animation:flip .6s}
+.gift{width:150px;height:120px;margin-top:40px;position:relative;border-radius:8px;background:linear-gradient(90deg,#b04a70 42%,var(--gold) 42% 58%,#b04a70 58%)}
+.gift i{position:absolute;left:-10px;right:-10px;top:-26px;height:30px;border-radius:6px;background:linear-gradient(90deg,var(--rose) 43%,var(--gold) 43% 57%,var(--rose) 57%);transition:.7s}
+.gift.open i{transform:translate(30px,-45px) rotate(24deg)}.gift.shake{animation:sh .4s}@keyframes sh{25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}
+#fx .lantern{top:auto;bottom:0;width:46px;height:60px;border-radius:40% 40% 18% 18%;background:linear-gradient(#ffd58a,#ff8a5c);box-shadow:0 0 35px #ffb347;animation:rise 6s ease-in forwards}
+#fx .firefly{width:7px;height:7px;border-radius:50%;background:#fff3a0;box-shadow:0 0 16px 6px #e9c98b;animation:glow 3s forwards}
+@keyframes glow{to{transform:translate(20px,-50px);opacity:0}}
+.heart{display:inline-block;width:10px;height:10px;background:var(--rose);transform:rotate(45deg);position:relative;margin-left:6px;text-decoration:none}
+.heart:before,.heart:after{content:'';position:absolute;width:10px;height:10px;border-radius:50%;background:inherit;left:-5px}.heart:after{left:0;top:-5px}
+.party{width:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.candles{display:flex;flex-wrap:wrap;justify-content:center;width:min(300px,100%)}
+.candle{width:11.1%;min-height:62px;padding:0;border:0;border-radius:8px;background:none;position:relative}
+.candle:before{content:'';position:absolute;bottom:0;left:calc(50% - 3px);width:6px;height:34px;border-radius:3px;background:repeating-linear-gradient(45deg,var(--gold) 0 4px,var(--rose) 4px 8px)}
+.candle:after{content:'';position:absolute;bottom:36px;left:calc(50% - 6px);width:12px;height:19px;border-radius:50% 50% 45% 45%;background:#ffb347;box-shadow:0 0 18px #ffb347;animation:fl .4s infinite alternate}
+.candle.out:after{background:#cbc3cc;box-shadow:none;animation:smoke 1.4s forwards}@keyframes smoke{to{transform:translateY(-30px) scale(1.8);opacity:0}}
+.cake{width:min(300px,100%);height:100px;margin-top:-8px;border-radius:14px;background:linear-gradient(var(--ink) 0 18%,var(--rose) 18% 58%,var(--lav) 58%);display:grid;place-items:center;position:relative;transition:.6s;flex:none}
+.cake b{font:600 2.2rem 'Playfair Display',serif;color:#5a233d}.party .note{width:100%}
+.cake.sliced{clip-path:polygon(0 0,47% 0,50% 100%,53% 0,100% 0,100% 100%,0 100%)}
